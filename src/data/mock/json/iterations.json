@@ -1,0 +1,35 @@
+{
+  "count": 3,
+  "value": [
+    {
+      "id": "a1b2c3d4-0001-4000-8000-000000000001",
+      "name": "Sprint 1",
+      "path": "DemoScrum\\Sprint 1",
+      "attributes": {
+        "startDate": "2026-11-23T00:00:00Z",
+        "finishDate": "2026-12-04T00:00:00Z",
+        "timeFrame": "past"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0002-4000-8000-000000000002",
+      "name": "Sprint 2",
+      "path": "DemoScrum\\Sprint 2",
+      "attributes": {
+        "startDate": "2026-12-07T00:00:00Z",
+        "finishDate": "2026-12-18T00:00:00Z",
+        "timeFrame": "current"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0003-4000-8000-000000000003",
+      "name": "Sprint 3",
+      "path": "DemoScrum\\Sprint 3",
+      "attributes": {
+        "startDate": "2027-01-04T00:00:00Z",
+        "finishDate": "2027-01-15T00:00:00Z",
+        "timeFrame": "future"
+      }
+    }
+  ]
+}

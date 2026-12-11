@@ -1,0 +1,2241 @@
+{
+  "1": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 1,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "2": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 2,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "3": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 3,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "4": {
+    "count": 3,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 4,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 4
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 4,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-11-23T14:10:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 4,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Wireframes del registro listos, falta la versión mobile.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 4,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-23T14:10:00Z",
+            "newValue": "2026-11-24T15:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 4
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Diseño aprobado por Lucía. Subido a Figma.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "5": {
+    "count": 4,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 5,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 6
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 5,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-11-24T19:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 6,
+            "newValue": 3
+          },
+          "System.History": {
+            "newValue": "<div>Estructura del formulario y estilos base.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 5,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-24T19:00:00Z",
+            "newValue": "2026-11-25T18:40:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 3,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 3,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Ajustes responsive; me llevó más de lo previsto.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 5,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-25T18:40:00Z",
+            "newValue": "2026-11-26T17:20:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 5,
+            "newValue": 7
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Formulario terminado y revisado.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "6": {
+    "count": 3,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 6,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 4
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 6,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-11-27T16:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 4,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Validaciones de email y contraseña.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 6,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-27T16:00:00Z",
+            "newValue": "2026-11-30T15:45:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 4
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Mensajes de error con el texto final.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "7": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 7,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "8": {
+    "count": 3,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 8,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 5
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 8,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-07T18:10:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 5,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Servicio de mail configurado, falta la plantilla.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 8,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-07T18:10:00Z",
+            "newValue": "2026-12-08T16:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 3,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Endpoint terminado con token de un solo uso.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "9": {
+    "count": 3,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 9,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 9,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-08T19:40:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 3,
+            "newValue": 1
+          },
+          "System.History": {
+            "newValue": "<div>Pantalla maquetada.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 9,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-08T19:40:00Z",
+            "newValue": "2026-12-09T15:20:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 1,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Conectada al endpoint de Tomás.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "10": {
+    "count": 3,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 10,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 10,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-10T18:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 3,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Encontré un bug con tokens vencidos, lo reporto y reestimo.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 10,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-10T18:00:00Z",
+            "newValue": "2026-12-11T14:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 1
+          },
+          "System.History": {
+            "newValue": "<div>Bug corregido, me queda probar en Safari.</div>"
+          }
+        }
+      }
+    ]
+  },
+  "11": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 11,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "12": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 12,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "13": {
+    "count": 4,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 13,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 6
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 13,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-09T19:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 6,
+            "newValue": 3
+          },
+          "System.History": {
+            "newValue": "<div>Primera versión de la consulta.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 13,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-09T19:00:00Z",
+            "newValue": "2026-12-10T18:20:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 3,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 3,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Agregué índices; bajó de 4s a 300ms.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 13,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-10T18:20:00Z",
+            "newValue": "2026-12-11T15:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 5,
+            "newValue": 7
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 1
+          },
+          "System.History": {
+            "newValue": "<div>Paginación lista, falta revisar con Sofía.</div>"
+          }
+        }
+      }
+    ]
+  },
+  "14": {
+    "count": 5,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 14,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 8
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 14,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-07T20:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 8,
+            "newValue": 5
+          },
+          "System.History": {
+            "newValue": "<div>Tabla base con columnas configurables.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 14,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-07T20:00:00Z",
+            "newValue": "2026-12-08T19:15:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 3,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 5,
+            "newValue": 4
+          },
+          "System.History": {
+            "newValue": "<div>Filtros por estado y fecha.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 14,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-08T19:15:00Z",
+            "newValue": "2026-12-09T18:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 5,
+            "newValue": 7
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 4,
+            "newValue": 3
+          },
+          "System.History": {
+            "newValue": "<div>Integré la consulta mock mientras Tomás termina la real.</div>"
+          }
+        }
+      },
+      {
+        "id": 5,
+        "workItemId": 14,
+        "rev": 5,
+        "revisedBy": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-09T18:30:00Z",
+            "newValue": "2026-12-11T16:10:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 7,
+            "newValue": 9
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 3,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Estados vacíos y de carga.</div>"
+          }
+        }
+      }
+    ]
+  },
+  "15": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 15,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      }
+    ]
+  },
+  "16": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 16,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "17": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 17,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 6
+          }
+        }
+      }
+    ]
+  },
+  "18": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 18,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      }
+    ]
+  },
+  "19": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 19,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "20": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 20,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "21": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 21,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "22": {
+    "count": 4,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 22,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 6
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 22,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-11-23T18:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 6,
+            "newValue": 4
+          },
+          "System.History": {
+            "newValue": "<div>Function creada con disparador a las 2 AM.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 22,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-23T18:30:00Z",
+            "newValue": "2026-11-24T19:10:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 4
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 4,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Configuración de variables de entorno.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 22,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-24T19:10:00Z",
+            "newValue": "2026-11-25T17:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 4,
+            "newValue": 6
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Desplegada y probada en el entorno de pruebas.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "23": {
+    "count": 4,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 23,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 5
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 23,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-11-26T19:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 5,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Consulta principal armada.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 23,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-26T19:30:00Z",
+            "newValue": "2026-11-27T18:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 3,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 1
+          },
+          "System.History": {
+            "newValue": "<div>Optimicé un JOIN que tardaba demasiado.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 23,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-27T18:00:00Z",
+            "newValue": "2026-12-01T16:20:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 5,
+            "newValue": 6
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 1,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Script terminado y documentado en el repo.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "24": {
+    "count": 2,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 24,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 2
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 24,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-03T20:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Documento del proceso publicado en la wiki.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "25": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 25,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "26": {
+    "count": 2,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 26,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 26,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-08T17:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 1
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 3,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Bloqueado: falta permiso de Contributor en la suscripción de pruebas. Pedido a IT.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      }
+    ]
+  },
+  "27": {
+    "count": 2,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 27,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 2
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 27,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-07T15:00:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Plantilla de mail terminada.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "28": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 28,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "29": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 29,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "30": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 30,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      }
+    ]
+  },
+  "31": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 31,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 8
+          }
+        }
+      }
+    ]
+  },
+  "32": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 32,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 4
+          }
+        }
+      }
+    ]
+  },
+  "33": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 33,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "34": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 34,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "35": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 35,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "36": {
+    "count": 4,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 36,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 6
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 36,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-11-25T14:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 6,
+            "newValue": 4
+          },
+          "System.History": {
+            "newValue": "<div>Calendario base con table_calendar.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 36,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-25T14:30:00Z",
+            "newValue": "2026-11-26T15:10:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 4
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 4,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Marcado de días con turnos disponibles.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 36,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-26T15:10:00Z",
+            "newValue": "2026-12-01T18:50:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 4,
+            "newValue": 6
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Pantalla terminada y probada en Android.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "37": {
+    "count": 3,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 37,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 5
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 37,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-02T19:20:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 3
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 5,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Endpoint con filtros por fecha.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 37,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-02T19:20:00Z",
+            "newValue": "2026-12-03T17:40:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 3,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 0
+          },
+          "System.History": {
+            "newValue": "<div>Tests del endpoint pasando.</div>"
+          },
+          "System.State": {
+            "oldValue": "Active",
+            "newValue": "Closed"
+          }
+        }
+      }
+    ]
+  },
+  "38": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 38,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "39": {
+    "count": 5,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 39,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 6
+          }
+        }
+      },
+      {
+        "id": 2,
+        "workItemId": 39,
+        "rev": 2,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-11-20T13:00:00Z",
+            "newValue": "2026-12-07T14:20:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 0,
+            "newValue": 2
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 6,
+            "newValue": 4
+          },
+          "System.History": {
+            "newValue": "<div>Pantalla de confirmación de turno.</div>"
+          },
+          "System.State": {
+            "oldValue": "New",
+            "newValue": "Active"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "workItemId": 39,
+        "rev": 3,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-07T14:20:00Z",
+            "newValue": "2026-12-08T18:45:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 2,
+            "newValue": 5
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 4,
+            "newValue": 5
+          },
+          "System.History": {
+            "newValue": "<div>Apareció un caso borde con turnos superpuestos; reestimo.</div>"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "workItemId": 39,
+        "rev": 4,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-08T18:45:00Z",
+            "newValue": "2026-12-09T19:30:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 5,
+            "newValue": 8
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 5,
+            "newValue": 2
+          },
+          "System.History": {
+            "newValue": "<div>Validación de superposición resuelta.</div>"
+          }
+        }
+      },
+      {
+        "id": 5,
+        "workItemId": 39,
+        "rev": 5,
+        "revisedBy": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "oldValue": "2026-12-09T19:30:00Z",
+            "newValue": "2026-12-10T17:10:00Z"
+          },
+          "Microsoft.VSTS.Scheduling.CompletedWork": {
+            "oldValue": 8,
+            "newValue": 9
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "oldValue": 2,
+            "newValue": 1
+          },
+          "System.History": {
+            "newValue": "<div>Ajustes finales de la animación.</div>"
+          }
+        }
+      }
+    ]
+  },
+  "40": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 40,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 4
+          }
+        }
+      }
+    ]
+  },
+  "41": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 41,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 4
+          }
+        }
+      }
+    ]
+  },
+  "42": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 42,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "43": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 43,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          }
+        }
+      }
+    ]
+  },
+  "44": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 44,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 4
+          }
+        }
+      }
+    ]
+  },
+  "45": {
+    "count": 1,
+    "value": [
+      {
+        "id": 1,
+        "workItemId": 45,
+        "rev": 1,
+        "revisedBy": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "fields": {
+          "System.ChangedDate": {
+            "newValue": "2026-11-20T13:00:00Z"
+          },
+          "System.State": {
+            "newValue": "New"
+          },
+          "Microsoft.VSTS.Scheduling.RemainingWork": {
+            "newValue": 3
+          }
+        }
+      }
+    ]
+  }
+}

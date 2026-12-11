@@ -1,0 +1,991 @@
+{
+  "count": 45,
+  "value": [
+    {
+      "id": 1,
+      "rev": 1,
+      "fields": {
+        "System.Id": 1,
+        "System.WorkItemType": "Epic",
+        "System.Title": "Portal de autogestión de clientes",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 2,
+      "rev": 1,
+      "fields": {
+        "System.Id": 2,
+        "System.WorkItemType": "Feature",
+        "System.Title": "Login y registro",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 1,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 3,
+      "rev": 1,
+      "fields": {
+        "System.Id": 3,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como cliente quiero registrarme con mi email",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 2,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 5,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 4,
+      "rev": 3,
+      "fields": {
+        "System.Id": 4,
+        "System.WorkItemType": "Task",
+        "System.Title": "Diseñar pantallas de registro en Figma",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 3,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 4,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 4,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-24T15:30:00Z"
+      }
+    },
+    {
+      "id": 5,
+      "rev": 4,
+      "fields": {
+        "System.Id": 5,
+        "System.WorkItemType": "Task",
+        "System.Title": "Maquetar formulario de registro",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 3,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 6,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 7,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-26T17:20:00Z"
+      }
+    },
+    {
+      "id": 6,
+      "rev": 3,
+      "fields": {
+        "System.Id": 6,
+        "System.WorkItemType": "Task",
+        "System.Title": "Validaciones y mensajes de error",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 3,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 4,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 4,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-30T15:45:00Z"
+      }
+    },
+    {
+      "id": 7,
+      "rev": 1,
+      "fields": {
+        "System.Id": 7,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como cliente quiero recuperar mi contraseña",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 2,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 3,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 8,
+      "rev": 3,
+      "fields": {
+        "System.Id": 8,
+        "System.WorkItemType": "Task",
+        "System.Title": "Endpoint de envío de mail de recuperación",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 7,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 5,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 5,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-08T16:30:00Z"
+      }
+    },
+    {
+      "id": 9,
+      "rev": 3,
+      "fields": {
+        "System.Id": 9,
+        "System.WorkItemType": "Task",
+        "System.Title": "Pantalla de nueva contraseña",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 7,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 3,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-09T15:20:00Z"
+      }
+    },
+    {
+      "id": 10,
+      "rev": 3,
+      "fields": {
+        "System.Id": 10,
+        "System.WorkItemType": "Task",
+        "System.Title": "Pruebas del flujo completo de recuperación",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 7,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 3,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 1,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-12-11T14:30:00Z"
+      }
+    },
+    {
+      "id": 11,
+      "rev": 1,
+      "fields": {
+        "System.Id": 11,
+        "System.WorkItemType": "Feature",
+        "System.Title": "Panel del cliente",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 1,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 12,
+      "rev": 1,
+      "fields": {
+        "System.Id": 12,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como cliente quiero ver el estado de mis trámites",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 11,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 8,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 13,
+      "rev": 4,
+      "fields": {
+        "System.Id": 13,
+        "System.WorkItemType": "Task",
+        "System.Title": "Consulta SQL de trámites por cliente",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 12,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 6,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 7,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 1,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-12-11T15:00:00Z"
+      }
+    },
+    {
+      "id": 14,
+      "rev": 5,
+      "fields": {
+        "System.Id": 14,
+        "System.WorkItemType": "Task",
+        "System.Title": "Componente de listado con filtros",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 12,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 8,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 9,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 2,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-12-11T16:10:00Z"
+      }
+    },
+    {
+      "id": 15,
+      "rev": 1,
+      "fields": {
+        "System.Id": 15,
+        "System.WorkItemType": "Task",
+        "System.Title": "Pruebas de rendimiento de la consulta",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 12,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 3,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 16,
+      "rev": 1,
+      "fields": {
+        "System.Id": 16,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como cliente quiero descargar mis comprobantes en PDF",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 11,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 5,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 17,
+      "rev": 1,
+      "fields": {
+        "System.Id": 17,
+        "System.WorkItemType": "Task",
+        "System.Title": "Generación de PDF en el servidor",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 16,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 6,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 6,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 18,
+      "rev": 1,
+      "fields": {
+        "System.Id": 18,
+        "System.WorkItemType": "Task",
+        "System.Title": "Botón de descarga y manejo de errores",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 16,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 3,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 19,
+      "rev": 1,
+      "fields": {
+        "System.Id": 19,
+        "System.WorkItemType": "Epic",
+        "System.Title": "Migración de reportes a la nube",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 20,
+      "rev": 1,
+      "fields": {
+        "System.Id": 20,
+        "System.WorkItemType": "Feature",
+        "System.Title": "Pipeline de datos",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 19,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 21,
+      "rev": 1,
+      "fields": {
+        "System.Id": 21,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como analista quiero que los reportes se generen solos cada noche",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 20,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 8,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 22,
+      "rev": 4,
+      "fields": {
+        "System.Id": 22,
+        "System.WorkItemType": "Task",
+        "System.Title": "Crear Azure Function con disparador programado",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 21,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 6,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 6,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-25T17:00:00Z"
+      }
+    },
+    {
+      "id": 23,
+      "rev": 4,
+      "fields": {
+        "System.Id": 23,
+        "System.WorkItemType": "Task",
+        "System.Title": "Script de extracción desde la base de datos",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 21,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 5,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 6,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-01T16:20:00Z"
+      }
+    },
+    {
+      "id": 24,
+      "rev": 2,
+      "fields": {
+        "System.Id": 24,
+        "System.WorkItemType": "Task",
+        "System.Title": "Documentar el proceso de generación",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 21,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 2,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 2,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-03T20:00:00Z"
+      }
+    },
+    {
+      "id": 25,
+      "rev": 1,
+      "fields": {
+        "System.Id": 25,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como analista quiero recibir un aviso si el reporte falla",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 20,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 3,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 26,
+      "rev": 2,
+      "fields": {
+        "System.Id": 26,
+        "System.WorkItemType": "Task",
+        "System.Title": "Configurar alertas en Azure Monitor",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 25,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 1,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 2,
+        "System.Tags": "Bloqueado",
+        "System.State": "Active",
+        "System.ChangedDate": "2026-12-08T17:30:00Z"
+      }
+    },
+    {
+      "id": 27,
+      "rev": 2,
+      "fields": {
+        "System.Id": 27,
+        "System.WorkItemType": "Task",
+        "System.Title": "Plantilla de mail de error",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 25,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 2,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 2,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-07T15:00:00Z"
+      }
+    },
+    {
+      "id": 28,
+      "rev": 1,
+      "fields": {
+        "System.Id": 28,
+        "System.WorkItemType": "Feature",
+        "System.Title": "Visualización de indicadores",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 19,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 29,
+      "rev": 1,
+      "fields": {
+        "System.Id": 29,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como gerente quiero un tablero con los indicadores del mes",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 28,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 8,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 30,
+      "rev": 1,
+      "fields": {
+        "System.Id": 30,
+        "System.WorkItemType": "Task",
+        "System.Title": "Definir indicadores con el área usuaria",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+          "displayName": "Martín Gómez",
+          "uniqueName": "martin.gomez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 29,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 3,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 31,
+      "rev": 1,
+      "fields": {
+        "System.Id": 31,
+        "System.WorkItemType": "Task",
+        "System.Title": "Construir gráficos del tablero",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 29,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 8,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 8,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 32,
+      "rev": 1,
+      "fields": {
+        "System.Id": 32,
+        "System.WorkItemType": "Task",
+        "System.Title": "Validar números contra el reporte actual",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 29,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 4,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 4,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 33,
+      "rev": 1,
+      "fields": {
+        "System.Id": 33,
+        "System.WorkItemType": "Epic",
+        "System.Title": "App mobile de turnos",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 34,
+      "rev": 1,
+      "fields": {
+        "System.Id": 34,
+        "System.WorkItemType": "Feature",
+        "System.Title": "Reserva de turnos",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 33,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 35,
+      "rev": 1,
+      "fields": {
+        "System.Id": 35,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como usuario quiero ver los horarios disponibles",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 34,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 5,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 36,
+      "rev": 4,
+      "fields": {
+        "System.Id": 36,
+        "System.WorkItemType": "Task",
+        "System.Title": "Pantalla de calendario en Flutter",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 35,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 6,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 6,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-01T18:50:00Z"
+      }
+    },
+    {
+      "id": 37,
+      "rev": 3,
+      "fields": {
+        "System.Id": 37,
+        "System.WorkItemType": "Task",
+        "System.Title": "Endpoint de disponibilidad horaria",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 1",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 35,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 5,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 5,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 0,
+        "System.State": "Closed",
+        "System.ChangedDate": "2026-12-03T17:40:00Z"
+      }
+    },
+    {
+      "id": 38,
+      "rev": 1,
+      "fields": {
+        "System.Id": 38,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como usuario quiero reservar y cancelar un turno",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 34,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 5,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 39,
+      "rev": 5,
+      "fields": {
+        "System.Id": 39,
+        "System.WorkItemType": "Task",
+        "System.Title": "Flujo de reserva con confirmación",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 1,
+        "System.Parent": 38,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 6,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 9,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 1,
+        "System.State": "Active",
+        "System.ChangedDate": "2026-12-10T17:10:00Z"
+      }
+    },
+    {
+      "id": 40,
+      "rev": 1,
+      "fields": {
+        "System.Id": 40,
+        "System.WorkItemType": "Task",
+        "System.Title": "Cancelación y liberación del horario",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 2,
+        "System.Parent": 38,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 4,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 4,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 41,
+      "rev": 1,
+      "fields": {
+        "System.Id": 41,
+        "System.WorkItemType": "Task",
+        "System.Title": "Pruebas en Android e iOS",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 2",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+          "displayName": "Tomás Álvarez",
+          "uniqueName": "tomas.alvarez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 38,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 4,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 4,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 42,
+      "rev": 1,
+      "fields": {
+        "System.Id": 42,
+        "System.WorkItemType": "Feature",
+        "System.Title": "Notificaciones",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+          "displayName": "Lucía Fernández",
+          "uniqueName": "lucia.fernandez@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 33,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 43,
+      "rev": 1,
+      "fields": {
+        "System.Id": 43,
+        "System.WorkItemType": "User Story",
+        "System.Title": "Como usuario quiero un recordatorio el día anterior al turno",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 42,
+        "Microsoft.VSTS.Scheduling.StoryPoints": 3,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 44,
+      "rev": 1,
+      "fields": {
+        "System.Id": 44,
+        "System.WorkItemType": "Task",
+        "System.Title": "Notificaciones locales programadas",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+          "displayName": "Valentina Sosa",
+          "uniqueName": "valentina.sosa@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 43,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 4,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 4,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    },
+    {
+      "id": 45,
+      "rev": 1,
+      "fields": {
+        "System.Id": 45,
+        "System.WorkItemType": "Task",
+        "System.Title": "Pantalla de preferencias de avisos",
+        "System.AreaPath": "DemoScrum",
+        "System.IterationPath": "DemoScrum\\Sprint 3",
+        "System.AssignedTo": {
+          "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+          "displayName": "Sofía Ríos",
+          "uniqueName": "sofia.rios@demo.dev"
+        },
+        "Microsoft.VSTS.Common.Priority": 3,
+        "System.Parent": 43,
+        "Microsoft.VSTS.Scheduling.OriginalEstimate": 3,
+        "Microsoft.VSTS.Scheduling.CompletedWork": 0,
+        "Microsoft.VSTS.Scheduling.RemainingWork": 3,
+        "System.State": "New",
+        "System.ChangedDate": "2026-11-20T13:00:00Z"
+      }
+    }
+  ]
+}

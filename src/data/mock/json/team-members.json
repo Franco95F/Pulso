@@ -1,0 +1,40 @@
+{
+  "count": 5,
+  "value": [
+    {
+      "identity": {
+        "id": "6f1c2a10-0001-4c1e-9a11-000000000001",
+        "displayName": "Lucía Fernández",
+        "uniqueName": "lucia.fernandez@demo.dev"
+      }
+    },
+    {
+      "identity": {
+        "id": "6f1c2a10-0002-4c1e-9a11-000000000002",
+        "displayName": "Martín Gómez",
+        "uniqueName": "martin.gomez@demo.dev"
+      }
+    },
+    {
+      "identity": {
+        "id": "6f1c2a10-0003-4c1e-9a11-000000000003",
+        "displayName": "Sofía Ríos",
+        "uniqueName": "sofia.rios@demo.dev"
+      }
+    },
+    {
+      "identity": {
+        "id": "6f1c2a10-0004-4c1e-9a11-000000000004",
+        "displayName": "Tomás Álvarez",
+        "uniqueName": "tomas.alvarez@demo.dev"
+      }
+    },
+    {
+      "identity": {
+        "id": "6f1c2a10-0005-4c1e-9a11-000000000005",
+        "displayName": "Valentina Sosa",
+        "uniqueName": "valentina.sosa@demo.dev"
+      }
+    }
+  ]
+}
