@@ -1,9 +1,8 @@
 import { HoursBar } from '../../components/HoursBar'
 import type { DailyUpdate, WorkItem } from '../../domain/types'
 import { daysAgo, relativeDay, STATE_LABELS, STATE_STYLES } from '../../lib/format'
+import { STALE_AFTER_DAYS } from '../../lib/sprintMetrics'
 
-/** Días sin novedad a partir de los cuales una tarea en curso se marca como "quieta". */
-export const STALE_AFTER_DAYS = 2
 
 interface WorkItemCardProps {
   item: WorkItem
@@ -56,7 +55,11 @@ export function WorkItemCard({
       </div>
 
       <div className="mt-3">
-        <HoursBar completed={item.completedWork ?? 0} remaining={item.remainingWork ?? 0} />
+        <HoursBar
+          completed={item.completedWork ?? 0}
+          remaining={item.remainingWork ?? 0}
+          blocked={item.blocked}
+        />
       </div>
 
       {isStale && (

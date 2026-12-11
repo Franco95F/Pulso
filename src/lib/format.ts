@@ -50,8 +50,11 @@ export function workdaysLeft(finishIso: string, today: Date = new Date()): numbe
   return count
 }
 
+const hoursFormatter = new Intl.NumberFormat('es-AR', { maximumFractionDigits: 1 })
+
+/** "8 h", "8,5 h" */
 export function formatHours(hours: number): string {
-  return `${Number.isInteger(hours) ? hours : hours.toFixed(1)} h`
+  return `${hoursFormatter.format(hours)} h`
 }
 
 export const STATE_LABELS: Record<WorkItemState, string> = {

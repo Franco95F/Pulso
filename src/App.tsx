@@ -1,6 +1,8 @@
 import { Navigate, Route, Routes } from 'react-router'
 import { Layout } from './components/Layout'
+import { RequirePermission } from './components/RequirePermission'
 import { MyItemsPage } from './features/my-items/MyItemsPage'
+import { TeamPage } from './features/team/TeamPage'
 import { ComingSoon } from './pages/ComingSoon'
 
 export default function App() {
@@ -11,19 +13,20 @@ export default function App() {
         <Route
           path="equipo"
           element={
-            <ComingSoon
-              title="Equipo"
-              description="Próximamente: quién no cargó el parte, bloqueos, vista de daily y burndown."
-            />
+            <RequirePermission action="team.viewMissingUpdates">
+              <TeamPage />
+            </RequirePermission>
           }
         />
         <Route
           path="proyectos"
           element={
-            <ComingSoon
-              title="Proyectos"
-              description="Próximamente: avance por proyecto, reasignación y prioridades."
-            />
+            <RequirePermission action="project.viewSummary">
+              <ComingSoon
+                title="Proyectos"
+                description="Próximamente: avance por proyecto, reasignación y prioridades."
+              />
+            </RequirePermission>
           }
         />
         <Route path="*" element={<Navigate to="/" replace />} />
