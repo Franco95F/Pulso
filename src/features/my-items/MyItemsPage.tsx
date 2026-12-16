@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { LoadError } from '../../components/LoadError'
 import { toDayKey } from '../../data/azure/mappers'
 import { can } from '../../domain/permissions'
 import type { DailyUpdate, WorkItem, WorkItemState } from '../../domain/types'
@@ -52,7 +53,7 @@ export function MyItemsPage() {
   }, [updates.data])
 
   if (workItems.isError || sprint.isError || updates.isError) {
-    return <p className="text-red-700">No se pudieron cargar los datos.</p>
+    return <LoadError errors={[workItems.error, sprint.error, updates.error]} />
   }
   if (!user || !sprint.data || workItems.isLoading || updates.isLoading) {
     return <p className="text-slate-500">Cargando…</p>

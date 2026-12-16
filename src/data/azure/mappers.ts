@@ -86,30 +86,55 @@ export function assignProjects(items: WorkItem[]): WorkItem[] {
 }
 
 /**
- * Convierte una revisión en parte diario. Devuelve null si la revisión no es un
- * parte (por ejemplo, solo cambió el estado o el título).
+ * Convierte las revisiones de UN work item en partes diarios.
+ *
+ * Una revisión es un parte si sumó horas completadas. Azure solo incluye en cada
+ * revisión los campos que cambiaron: si el restante no cambió, no viene. Por eso
+ * recorremos las revisiones en orden y vamos recordando el último restante conocido.
  */
-export function toDailyUpdate(update: AdoWorkItemUpdate): DailyUpdate | null {
-  const fields = update.fields
-  const completed = fields?.['Microsoft.VSTS.Scheduling.CompletedWork']
-  const remaining = fields?.['Microsoft.VSTS.Scheduling.RemainingWork']
-  const date = fields?.['System.ChangedDate']?.newValue
-  if (!completed || !remaining || !date) return null
+export function toDailyUpdates(updates: AdoWorkItemUpdate[]): DailyUpdate[] {
+  const result: DailyUpdate[] = []
+  let remaining = 0
 
-  return {
-    id: `${update.workItemId}-${update.rev}`,
-    workItemId: update.workItemId,
-    authorId: update.revisedBy.id,
-    date,
-    hoursWorked: (completed.newValue ?? 0) - (completed.oldValue ?? 0),
-    remainingAfter: remaining.newValue ?? 0,
-    comment: stripHtml(fields?.['System.History']?.newValue ?? ''),
+  for (const update of [...updates].sort((a, b) => a.rev - b.rev)) {
+    const fields = update.fields
+    const remainingChange = fields?.['Microsoft.VSTS.Scheduling.RemainingWork']
+    if (remainingChange?.newValue !== undefined) remaining = remainingChange.newValue
+
+    const completed = fields?.['Microsoft.VSTS.Scheduling.CompletedWork']
+    const date = fields?.['System.ChangedDate']?.newValue
+    const hoursWorked = (completed?.newValue ?? 0) - (completed?.oldValue ?? 0)
+    if (!completed || !date || hoursWorked <= 0) continue
+
+    result.push({
+      id: `${update.workItemId}-${update.rev}`,
+      workItemId: update.workItemId,
+      authorId: update.revisedBy.id,
+      date,
+      hoursWorked,
+      remainingAfter: remaining,
+      comment: htmlToText(fields?.['System.History']?.newValue ?? ''),
+    })
   }
+  return result
 }
 
-/** Azure DevOps guarda los comentarios como HTML. */
-function stripHtml(html: string): string {
-  return html.replace(/<[^>]*>/g, '').trim()
+const HTML_ENTITIES: Record<string, string> = {
+  '&amp;': '&',
+  '&lt;': '<',
+  '&gt;': '>',
+  '&quot;': '"',
+  '&#39;': "'",
+  '&nbsp;': ' ',
+}
+
+/** Azure DevOps guarda los comentarios como HTML: lo pasamos a texto plano. */
+function htmlToText(html: string): string {
+  return html
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (entity) => HTML_ENTITIES[entity])
+    .trim()
 }
 
 /** "2026-12-11" en hora local (para comparar días sin líos de zona horaria). */

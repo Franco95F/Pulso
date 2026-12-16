@@ -121,7 +121,7 @@ export function DailyUpdateDialog({ item, onClose, onSaved }: DailyUpdateDialogP
 
         {(error || submit.isError) && (
           <p role="alert" className="text-sm text-red-700">
-            {error ?? 'No se pudo guardar el parte. Probá de nuevo.'}
+            {error ?? submit.error?.message ?? 'No se pudo guardar el parte. Probá de nuevo.'}
           </p>
         )}
 

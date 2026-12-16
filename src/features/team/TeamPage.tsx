@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { LoadError } from '../../components/LoadError'
 import { toDayKey } from '../../data/azure/mappers'
 import type { WorkItem } from '../../domain/types'
 import { useCurrentSprint, useDailyUpdates, useTeam, useWorkItems } from '../../hooks/queries'
@@ -33,7 +34,7 @@ export function TeamPage() {
   const alerts = useMemo(() => sprintAlerts(tasks, allUpdates, today), [tasks, allUpdates, today])
 
   if (sprint.isError || team.isError || workItems.isError || updates.isError) {
-    return <p className="text-red-700">No se pudieron cargar los datos.</p>
+    return <LoadError errors={[sprint.error, team.error, workItems.error, updates.error]} />
   }
   if (!sprint.data || team.isLoading || workItems.isLoading || updates.isLoading) {
     return <p className="text-slate-500">Cargando…</p>

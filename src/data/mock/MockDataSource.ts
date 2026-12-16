@@ -16,7 +16,7 @@ import type {
 } from '../azure/types'
 import {
   assignProjects,
-  toDailyUpdate,
+  toDailyUpdates,
   toSprint,
   toTeamMember,
   toWorkItem,
@@ -86,9 +86,7 @@ export class MockDataSource implements DataSource {
     this.sprints = iterations.value.map((i) => toSprint(i, today))
     this.workItems = assignProjects(items.value.map(toWorkItem))
     this.updates = Object.values(updates)
-      .flatMap((list) => list.value)
-      .map(toDailyUpdate)
-      .filter((u): u is DailyUpdate => u !== null)
+      .flatMap((list) => toDailyUpdates(list.value))
       .sort((a, b) => a.date.localeCompare(b.date))
   }
 

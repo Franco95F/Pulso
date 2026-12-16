@@ -1,4 +1,5 @@
 import { NavLink, Outlet } from 'react-router'
+import { isAzureMode } from '../data/instance'
 import { can } from '../domain/permissions'
 import type { Action } from '../domain/permissions'
 import { ROLE_LABELS } from '../domain/types'
@@ -16,9 +17,15 @@ export function Layout() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      <div className="bg-amber-100 px-4 py-1.5 text-center text-xs text-amber-900">
-        Modo demo: datos ficticios. Los cambios se pierden al recargar la página.
-      </div>
+      {isAzureMode ? (
+        <div className="bg-emerald-100 px-4 py-1.5 text-center text-xs text-emerald-900">
+          Conectado a Azure DevOps: los cambios se guardan en el proyecto real.
+        </div>
+      ) : (
+        <div className="bg-amber-100 px-4 py-1.5 text-center text-xs text-amber-900">
+          Modo demo: datos ficticios. Los cambios se pierden al recargar la página.
+        </div>
+      )}
 
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-3">
